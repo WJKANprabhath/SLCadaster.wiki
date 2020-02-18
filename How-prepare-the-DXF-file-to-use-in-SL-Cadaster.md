@@ -14,9 +14,9 @@ While preparing the DXF for this task, the following step is the one and only ex
 - Origin of every lot numbers in the “LOTNO” layer must be within its own perimeter 
   (By scaling the lot numbers can make smaller).[See image](https://drive.google.com/file/d/1JHHJoRYVr4b5SOV2htvdjrBaz5u_MAiQ/view?usp=sharing) 
 - Each and every single polygon should only contain one lot number in LOTNO layer but the duplication of the same lot number is allowed. 
+- If there sheets in your plan, please number that polygons as "sh".[See image](https://drive.google.com/open?id=1hjwG2OPfESJT2MJVwT3QB8fldyQUqQvt)
 ![](https://drive.google.com/file/d/1JHHJoRYVr4b5SOV2htvdjrBaz5u_MAiQ/view?usp=sharing)
 
--If there sheets in your plan, please number that polygons as "sh".[See image](https://drive.google.com/open?id=1hjwG2OPfESJT2MJVwT3QB8fldyQUqQvt)
 
 
 
